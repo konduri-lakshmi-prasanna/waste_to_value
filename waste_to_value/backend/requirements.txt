@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy==2.0.45
+pydantic
+python-dotenv
+passlib[bcrypt]
+python-jose
+mysql-connector-python
